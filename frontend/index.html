@@ -1,0 +1,39 @@
+<!-- frontend/index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartStock - Manajemen Stok UMKM</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-dark px-4" style="background-color: #0F265C;">
+    <span class="navbar-brand fw-bold">SMARTSTOCK</span>
+  </nav>
+  <div class="container my-4">
+    <div class="row g-3 mb-4">
+      <div class="col-md-4"><div class="card p-3 shadow-sm"><h6>Total Produk</h6><h2 id="total-prod">0</h2></div></div>
+      <div class="col-md-4"><div class="card p-3 shadow-sm"><h6>Total Kategori</h6><h2 id="total-cat">0</h2></div></div>
+      <div class="col-md-4"><div class="card p-3 shadow-sm"><h6>Total Transaksi</h6><h2 id="total-trx">0</h2></div></div>
+    </div>
+
+    <div class="card p-4 shadow-sm mb-4">
+      <h5>Catat Transaksi Penjualan</h5>
+      <form id="trx-form" class="row g-2">
+        <div class="col-md-5"><select id="trx-product" class="form-select" required></select></div>
+        <div class="col-md-4"><input type="number" id="trx-qty" class="form-control" placeholder="Jumlah beli" min="1" required></div>
+        <div class="col-md-3"><button type="submit" class="btn btn-primary w-100" style="background-color:#2563EB;">Simpan Transaksi</button></div>
+      </form>
+    </div>
+
+    <div class="card p-4 shadow-sm">
+      <h5>Daftar Produk</h5>
+      <table class="table table-striped mt-2">
+        <thead><tr><th>ID</th><th>Nama Produk</th><th>Harga</th><th>Stok</th></tr></thead>
+        <tbody id="product-table"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
